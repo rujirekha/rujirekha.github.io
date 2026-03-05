@@ -15,7 +15,9 @@ Designing experiences at the intersection of user needs and emerging technology.
 
 ## Currently Building
 
-- 🔬 UX Research Automation — Using LLMs to extract insights from user interview transcripts
+- 🔬 **Design Decision Cost Estimator** — A tool that estimates engineering cost, 
+infrastructure cost, and carbon impact of UI design decisions at the design stage. 
+Inspired by discovering my own portfolio scores E on websitecarbon.com.
 - 🎓 Thesis: Enhancing User Experience in Data-heavy UIs · Trading Sentiment Portal
 
 ---
